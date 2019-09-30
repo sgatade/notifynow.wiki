@@ -1,12 +1,16 @@
 Welcome to the notifynow wiki!
 
-# Components
+## Components
 
-## Mobile App (React?)
-## Web App (React?)
-## Backend (NodeJS & MongoDB)
-## API (ExpressJS)
+### Mobile App
+ReactJS (?)
+### Web App
+HTML, CSS, ReactJS (?)
+### Backend
+NodeJS, ExpressJS & MongoDB
+### API
+ExpressJS
 
-# Mockups 
-## Mobile App
-## Web App
+## Mock-ups 
+### Mobile App
+### Web App
